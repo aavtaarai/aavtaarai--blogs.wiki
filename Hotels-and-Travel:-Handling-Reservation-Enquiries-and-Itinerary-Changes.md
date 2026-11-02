@@ -26,24 +26,24 @@ Changes are harder than first enquiries because they involve existing guests, an
 
 The fix is not simply more staff. It is a consistent process, supported by tools that never sleep.
 
-A Practical Framework for Handling Reservation Enquiries
-1. Respond within minutes, on the guest’s channel
+### A Practical Framework for Handling Reservation Enquiries
+**1. Respond within minutes, on the guest’s channel**
 
 Guests reach out by phone, WhatsApp and email, and they expect a reply on the same channel. Aim for an acknowledgement within minutes, even if a full answer needs a person. Speed signals reliability before the guest has stayed a single night.
 
-2. Build one source of truth
+**2. Build one source of truth**
 
 Keep room types, rates, inclusions, policies, seasonal rules and FAQs in one maintained knowledge base. Everyone, human or automated, should answer from the same information. This removes the “front desk said one thing, reservations said another” problem.
 
-3. Qualify the enquiry quickly
+**3. Qualify the enquiry quickly**
 
 Capture the essentials in the first exchange: travel dates, number of guests, room preference, budget, purpose of travel and any special requests. A short, well-structured set of questions turns a vague “what are your rates?” into a ready-to-close booking opportunity.
 
-4. Make booking the easy next step
+**4. Make booking the easy next step**
 
 Do not end a reply with “let us know.” Offer a specific option, such as “A deluxe room is available for those dates. Shall I hold it for you?”, and make the confirmation, payment link or callback simple.
 
-5. Follow up on the enquiries that go quiet
+**5. Follow up on the enquiries that go quiet**
 
 Many travellers ask, get distracted and disappear. A polite follow-up a few hours or a day later often recovers a booking that would otherwise be lost.
 
