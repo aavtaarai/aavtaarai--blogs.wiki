@@ -88,4 +88,4 @@ Aavtaar’s own figures point to under-five-second response times and a large sh
 
 Reservation enquiries and itinerary changes are the moments where a traveller decides whether you are easy to deal with. Fast replies, accurate information and smooth handovers win bookings and repeat guests. Whether you start with one channel or all three, the goal is the same: no enquiry left waiting, and no guest asked to repeat themselves.
 
-Ready to see how this could work for your property or travel business? [text](https://www.aavtaar.ai/ai-agents-travel-hospitality#demo-form) with the AavtaarAI team and tell them where you want to automate first.
+Ready to see how this could work for your property or travel business? [Book free demo](https://www.aavtaar.ai/ai-agents-travel-hospitality#demo-form) with the AavtaarAI team and tell them where you want to automate first.
