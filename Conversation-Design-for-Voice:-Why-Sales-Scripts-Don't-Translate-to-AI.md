@@ -58,7 +58,7 @@ The second version gives context, shows respect for the person's time, and invit
 
 On voice, pauses carry meaning. A long silence feels like a dropped call. Responding too fast feels robotic. Natural turn-taking, with short acknowledgments like "Got it" or "Sure, that makes sense," helps the customer feel heard.
 
-Timing matters for sales too. Leads are warmest right after they enquire. Teams that reach out while interest is fresh, instead of the next morning, tend to see that difference in their pipeline. This is where an [AI voice agent](https://www.aavtaar.ai/ai-agent-sales) earns its place: it can start that conversation within seconds, at any hour, and still sound like a thoughtful person rather than a recording.
+Timing matters for sales too. Leads are warmest right after they enquire. Teams that reach out while interest is fresh, instead of the next morning, tend to see that difference in their pipeline. This is where an [AI voice agent](https://www.aavtaar.ai/ai-voice-agent) earns its place: it can start that conversation within seconds, at any hour, and still sound like a thoughtful person rather than a recording.
 
 ### Don't Forget Tone and Brand Voice
 
@@ -84,4 +84,4 @@ Aavtaar's AI agents are built to complete real tasks, not just recite lines: qua
 
 A sales script tells an agent what to say. Conversation design tells it how to listen, respond, recover, and know when to step aside. For voice AI, the second skill matters far more. Teams that stop translating scripts and start designing conversations get calls that feel natural, customers who stay on the line, and results that scale.
 
-Ready to hear what that sounds like? [Book a free demo ](https://www.aavtaar.ai/ai-agent-sales#demo-form) and see how AI agents can handle your calls, chats and inbox 24/7.
+Ready to hear what that sounds like? [Book a free demo ](https://www.aavtaar.ai/ai-voice-agent#demo-form) and see how AI agents can handle your calls, chats and inbox 24/7.
