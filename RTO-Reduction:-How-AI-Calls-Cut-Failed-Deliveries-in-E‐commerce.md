@@ -15,14 +15,19 @@ Most of these can be spotted or fixed while there is still time to act.
 ### Where AI Calls Make the Difference
 
 An AI voice agent can call every buyer at key points in the order journey, hold a natural conversation and record the outcome. No one has to work through a calling list by hand.
+
 **1. COD Order Confirmation**
 Soon after checkout, the agent confirms the item, amount and intent to receive it. If the buyer wants to cancel, you learn it before paying to ship the parcel. Unclear orders can be held for review.
+
 **2. Address Verification**
 The agent reads back the address and asks for missing details such as a landmark or house number. Corrections go to your team before dispatch.
+
 **3. Availability Check Before Delivery**
 A short call confirms that someone will be available and that cash is ready for COD orders. If the day does not suit the buyer, the preferred date can be captured and passed to your courier.
+
 **4. Failed Attempt Follow-Up**
 This is the non-delivery report (NDR) stage, and speed matters. The agent calls soon after a missed attempt, finds out what happened and records whether the buyer wants reattempt, rescheduling or cancellation.
+
 **5. Escalation to a Person**
 Damaged-item concerns, payment disputes and upset customers need human judgement. A good setup transfers these calls with the context attached, so the buyer does not have to repeat the story.
 
@@ -39,20 +44,31 @@ For online sellers, this provides a practical base for a RTO reduction workflow:
 ### Best Practices for Delivery Calls
 
 • Keep each call short and focused on one decision.
+
 • Speak the customer's preferred language where your setup supports it.
+
 • Call at reasonable hours and limit repeat attempts.
+
 • Identify your brand clearly and never ask for OTPs, PINs or card details.
+
 • Follow applicable consent, telecom and data protection rules.
+
 • Start with high-risk orders, such as first-time COD buyers or incomplete addresses.
 
 ### Metrics to Track
 
 **Measure your current performance first, then compare:**
+
 • RTO rate, split by COD and prepaid orders
+
 • First-attempt delivery success
+
 • Call connection and order confirmation rates
+
 • Addresses corrected before dispatch
+
 • NDR orders delivered after follow-up
+
 • Cost of calling compared with return costs avoided
 Test on one product category or region and keep a comparison group. This shows what the calls actually changed.
 
