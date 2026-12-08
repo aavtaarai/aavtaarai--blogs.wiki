@@ -4,11 +4,17 @@ Many of these returns begin with a small gap in communication. A quick, well-tim
 ## Why E-commerce Deliveries Fail
 
 Failed deliveries usually trace back to a handful of causes:
+
 • Unconfirmed cash on delivery (COD) orders: The buyer ordered on impulse and has since changed their mind.
+
 • Wrong or incomplete addresses: A missing flat number, landmark or PIN code stalls the delivery.
+
 • Customer unavailable: Nobody is home, or the delivery agent's call goes unanswered.
+
 • Cash not ready: The COD buyer cannot pay at the door.
+
 • Delays: The need has passed, or the buyer has purchased elsewhere.
+
 • Disputed attempts: The record says "refused" or "not reachable", but the customer disagrees.
 Most of these can be spotted or fixed while there is still time to act.
 
